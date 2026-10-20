@@ -18,7 +18,7 @@ Abra `http://127.0.0.1:4173`. O terminal precisa continuar aberto; `Ctrl+C` ence
 
 Para mudar um produto, edite a lista correspondente em `public/index.html`. Para mudar espaçamento, tipografia ou cores, edite `public/styles.css`. A documentação acompanha as mudanças de comportamento e estrutura.
 
-A base HTML/CSS é a primeira proposta local. As próximas decisões de tecnologia e código seguem o contexto do site e as práticas do curso.dev, com critérios explicados ao responsável antes de incorporar complexidade.
+A base HTML/CSS é a primeira proposta local. As próximas decisões de tecnologia e código seguem o contexto do site e as diretrizes de desenvolvimento, com critérios explicados ao responsável antes de incorporar complexidade.
 
 ## Estado
 
